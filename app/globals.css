@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Brand Colors */
+  --color-terracotta: #C8472A;
+  --color-terracotta-dark: #a8391f;
+  --color-terracotta-light: #e05a3a;
+  --color-bone: #F4EFE4;
+  --color-bone-dark: #e8e0cf;
+  --color-black: #0F0C09;
+  --color-black-soft: #1a1612;
+  --color-gold: #C9963A;
+  --color-gold-light: #d9aa55;
+  --color-gold-dark: #a87a28;
+
+  /* Neutral shades */
+  --color-stone-50: #faf9f7;
+  --color-stone-100: #f4f0e8;
+  --color-stone-200: #e8e0d0;
+  --color-stone-300: #d4c9b0;
+  --color-stone-800: #2d2820;
+  --color-stone-900: #1a1612;
+
+  /* Typography */
+  --font-display: var(--font-playfair);
+  --font-sans: var(--font-dm-sans);
+
+  /* Spacing */
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-bone);
+    color: var(--color-black);
+    font-family: var(--font-sans), system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display), Georgia, serif;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .section-padding {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+  }
+
+  @media (min-width: 768px) {
+    .section-padding {
+      padding-top: 7rem;
+      padding-bottom: 7rem;
+    }
+  }
+}
